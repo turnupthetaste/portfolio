@@ -1,5 +1,5 @@
 #projects {
-  background-color: $white-color;
+  background-color: $bg-color;
   color: $dark-blue-text;
   margin-top: -10rem;
   padding-top: 15rem;
@@ -24,8 +24,26 @@
       }
     }
 
+    .row > [class*="col-"] {
+      display: flex;
+      margin-bottom: 5.6rem;
+    }
+
     &__text {
       text-align: left;
+      display: flex;
+      flex-direction: column;
+      width: 100%;
+
+      p {
+        font-size: 1.7rem;
+        line-height: 1.65;
+      }
+
+      .cta-btn {
+        margin-top: auto;
+        align-self: flex-start;
+      }
 
       @include respond(phone) {
         margin-bottom: 2.5rem !important;
@@ -46,6 +64,25 @@
 
       & p > a {
         color: $secondary-color;
+      }
+    }
+
+    &__tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.8rem;
+      list-style: none;
+      padding: 0;
+      margin: 0 0 2.4rem;
+
+      li {
+        font-family: "Montserrat", sans-serif;
+        font-size: 1.25rem;
+        font-weight: bold;
+        color: $secondary-color;
+        border: 1px solid rgba($secondary-color, 0.45);
+        border-radius: 999px;
+        padding: 0.3rem 1rem;
       }
     }
 

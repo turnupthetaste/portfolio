@@ -12030,7 +12030,7 @@ body {
 }
 
 ::-webkit-scrollbar-track {
-  background: #f1f1f1;
+  background: #2b1b36;
 }
 
 ::-webkit-scrollbar-thumb {
@@ -12039,6 +12039,10 @@ body {
 
 ::-webkit-scrollbar-thumb:hover {
   background: #ce3bff;
+}
+
+body {
+  background-color: #000;
 }
 
 h1, .h1 {
@@ -12250,19 +12254,30 @@ a:hover {
 }
 
 .social-links a {
-  color: #000;
+  color: #bba4ff;
   width: 5rem;
   height: 5rem;
   flex-direction: column;
   justify-content: center;
   margin: 1.6rem;
-  font-size: 3rem;
+  font-size: 2rem;
+  font-weight: bold;
   transition: all .2s ease-in;
   display: flex;
 }
 
 .social-links a:hover {
+  color: #ce3bff;
   transform: translateY(-2px);
+}
+
+.back-to-top {
+  color: #bba4ff;
+  font-size: 1.4rem;
+}
+
+.back-to-top:hover {
+  color: #ce3bff;
 }
 
 .back-to-top i {
@@ -12333,6 +12348,7 @@ section {
   height: 100%;
   flex-direction: column;
   justify-content: center;
+  align-items: center;
   display: flex;
 }
 
@@ -12343,13 +12359,16 @@ section {
 }
 
 #about .about-wrapper__info-text {
-  text-align: left;
-  margin-top: 20px;
+  text-align: center;
+  max-width: 62ch;
+  margin: 2.4rem auto 3.2rem;
+  font-size: 1.8rem;
+  line-height: 1.7;
 }
 
 @media (max-width: 56.25em) {
   #about .about-wrapper__info-text {
-    text-align: left;
+    text-align: center;
   }
 }
 
@@ -12458,8 +12477,8 @@ section {
 
 @media (max-width: 37.5em) {
   #hero .hero-title {
-    font-size: 3.5rem;
-    line-height: 1.5;
+    font-size: 2.8rem;
+    line-height: 1.35;
   }
 }
 
@@ -12523,8 +12542,26 @@ section {
   }
 }
 
+#projects .project-wrapper .row > [class*="col-"] {
+  margin-bottom: 5.6rem;
+  display: flex;
+}
+
 #projects .project-wrapper__text {
   text-align: left;
+  width: 100%;
+  flex-direction: column;
+  display: flex;
+}
+
+#projects .project-wrapper__text p {
+  font-size: 1.7rem;
+  line-height: 1.65;
+}
+
+#projects .project-wrapper__text .cta-btn {
+  align-self: flex-start;
+  margin-top: auto;
 }
 
 @media (max-width: 37.5em) {
@@ -12553,6 +12590,25 @@ section {
 
 #projects .project-wrapper__text p > a {
   color: #bba4ff;
+}
+
+#projects .project-wrapper__tags {
+  flex-wrap: wrap;
+  gap: .8rem;
+  margin: 0 0 2.4rem;
+  padding: 0;
+  list-style: none;
+  display: flex;
+}
+
+#projects .project-wrapper__tags li {
+  color: #bba4ff;
+  border: 1px solid #bba4ff73;
+  border-radius: 999px;
+  padding: .3rem 1rem;
+  font-family: Montserrat, sans-serif;
+  font-size: 1.25rem;
+  font-weight: bold;
 }
 
 #projects .project-wrapper__image {

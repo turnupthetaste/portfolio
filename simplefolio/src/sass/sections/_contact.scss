@@ -9,7 +9,7 @@
   padding: 10rem 0 10rem 0;  // Padding topo menor para subir o background visualmente
   margin-top: -15rem;
   margin-bottom: -1px;
-  color: $white-color;
+  color: $bg-color;
 
   @include respond(tab-land) {
     padding: 10rem 0;

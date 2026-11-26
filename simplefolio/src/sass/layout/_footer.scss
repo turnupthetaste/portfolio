@@ -1,6 +1,6 @@
 .footer {
   background-color: $dark-grey;
-  color: $white-color;
+  color: $bg-color;
   padding: 4.8rem 0;
 
   @include respond(phone) {
@@ -8,11 +8,11 @@
   }
 
   &__text {
-    color: darken($white-color, 50%);
+    color: darken($bg-color, 50%);
     font-size: 1.3rem;
 
     a {
-      color: darken($white-color, 50%);
+      color: darken($bg-color, 50%);
       font-size: 1.3rem;
       transition: all 0.4s;
       display: inline-block;
@@ -44,21 +44,32 @@
     display: flex;
     flex-direction: column;
     justify-content: center;
-    color: $white-color;
-    font-size: 3rem;
+    color: $secondary-color;
+    font-size: 2rem;
+    font-weight: bold;
     width: 5rem;
     height: 5rem;
     margin: $default-font-size $default-font-size;
     transition: all 0.2s ease-in;
 
     &:hover {
+      color: $primary-color;
       transform: translateY(-2px);
     }
   }
 }
 
+.back-to-top {
+  color: $secondary-color;
+  font-size: 1.4rem;
+
+  &:hover {
+    color: $primary-color;
+  }
+}
+
 .back-to-top i {
-  color: $white-color;
+  color: $bg-color;
   margin: 1rem 0 $default-font-size;
   transition: all 0.2s ease-in;
 

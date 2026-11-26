@@ -18,11 +18,17 @@ body {
   height: 10px;
 }
 ::-webkit-scrollbar-track {
-  background: #f1f1f1;
+  background: $dark-grey;
 }
 ::-webkit-scrollbar-thumb {
   background: $light-grey;
 }
 ::-webkit-scrollbar-thumb:hover {
   background: $primary-color;
+}
+
+// Fundo escuro no body: evita a faixa branca que aparecia no corte diagonal
+// entre "Sobre mim" e "Projetos"
+body {
+  background-color: $bg-color;
 }

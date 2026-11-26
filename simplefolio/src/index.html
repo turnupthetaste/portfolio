@@ -9,7 +9,7 @@
     <link rel="stylesheet" href="theme-vars.css" />
 
     <!-- CSS principal do simplefolio -->
-    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="styles.scss" />
 
     <style>
       .profile-img {
@@ -18,8 +18,7 @@
         object-fit: cover;
         border-radius: 50%;
         border: none;
-        box-shadow: var(--shadow-md);
-        margin-top: -40px;
+        box-shadow: 0 0 30px rgba(43, 27, 54, 0.45);
       }
     </style>
   </head>
@@ -46,13 +45,17 @@
             <img
               src="assets/felipe.jpg"
               alt="Foto de Felipe Fernandes Corrêa"
-              class="img-fluid profile-img shadow-lg"
+              class="img-fluid profile-img"
             />
           </div>
           <div class="about-wrapper__info load-hidden">
             <p class="about-wrapper__info-text">
-              Estudante de Desenvolvimento de Software Multiplataforma na FATEC. <br/>
-              Apaixonado por desenvolvimento web full stack, com foco em usabilidade, organização e boas práticas.
+              Estudante de Desenvolvimento de Software Multiplataforma na FATEC Jacareí e técnico de redes,
+              atuando como líder de NOC em um provedor de internet. No dia a dia, trabalho com redes de fibra
+              e automatizo rotinas de operação com Python.
+              <br /><br />
+              No desenvolvimento, gosto de construir aplicações web full stack com foco em usabilidade,
+              organização e boas práticas.
             </p>
             <span class="about-wrapper__cta">
               <a href="#contact" class="cta-btn cta-btn--resume">Entre em contato</a>
@@ -74,8 +77,9 @@
               <div class="project-wrapper__text load-hidden">
                 <h3 class="project-wrapper__text-title">Projeto DSM-1 (Scrum)</h3>
                 <p class="mb-4">
-                  Sistema de curso Scrum com backend em Node.js, frontend em HTML/CSS/JS e banco PostgreSQL.
+                  Site de curso sobre o framework Scrum, com cadastro e consulta de registros em banco de dados.
                 </p>
+                <ul class="project-wrapper__tags"><li>HTML/CSS/JS</li><li>Node.js</li><li>PostgreSQL</li></ul>
                 <a href="https://github.com/TechWizards-Tech/DSM-1" target="_blank" class="cta-btn cta-btn--hero">Repositório</a>
               </div>
             </div>
@@ -85,8 +89,9 @@
               <div class="project-wrapper__text load-hidden">
                 <h3 class="project-wrapper__text-title">NutriWizards</h3>
                 <p class="mb-4">
-                  Aplicativo para cálculo de calorias e monitoramento nutricional. Backend em Node.js, frontend com React e banco PostgreSQL.
+                  Aplicativo para cálculo de calorias e monitoramento nutricional.
                 </p>
+                <ul class="project-wrapper__tags"><li>React</li><li>Node.js</li><li>PostgreSQL</li></ul>
                 <a href="https://github.com/TechWizards-Tech/NutriWizards" target="_blank" class="cta-btn cta-btn--hero">Repositório</a>
               </div>
             </div>
@@ -96,8 +101,9 @@
               <div class="project-wrapper__text load-hidden">
                 <h3 class="project-wrapper__text-title">Wizard Winds</h3>
                 <p class="mb-4">
-                  Plataforma de alerta para navegação no Lago de Furnas. Backend em Node.js, frontend em React/Tailwind/Framer Motion. MongoDB atualizado pela API do projeto.
+                  Plataforma de alertas para navegação no Lago de Furnas, com dados atualizados pela API do projeto.
                 </p>
+                <ul class="project-wrapper__tags"><li>React</li><li>Tailwind</li><li>Framer Motion</li><li>Node.js</li><li>MongoDB</li></ul>
                 <a href="https://github.com/TechWizards-Tech/HALF-TECH---DSM-3" target="_blank" class="cta-btn cta-btn--hero">Repositório</a>
               </div>
             </div>
@@ -107,10 +113,34 @@
               <div class="project-wrapper__text load-hidden">
                 <h3 class="project-wrapper__text-title">Microwizards</h3>
                 <p class="mb-4">
-                  Sistema para captura e transmissão por Wi-Fi de imagens de microscópios ópticos,
-                  permitindo visualização em tempo real via web e app mobile.
+                  Sistema para captura e transmissão por Wi-Fi de imagens de microscópios ópticos, com visualização em tempo real via web e app mobile.
                 </p>
+                <ul class="project-wrapper__tags"><li>Raspberry Pi</li><li>Python/Flask</li><li>React</li><li>React Native</li></ul>
                 <a href="https://github.com/TechWizards-Tech/TECH-WIZARDS-DSM-4" target="_blank" class="cta-btn cta-btn--hero">Repositório</a>
+              </div>
+            </div>
+
+            <!-- Projeto 5 – WizardVision (DSM-5) -->
+            <div class="col-lg-4 col-sm-12">
+              <div class="project-wrapper__text load-hidden">
+                <h3 class="project-wrapper__text-title">WizardVision</h3>
+                <p class="mb-4">
+                  Análise de desempenho físico de atletas de futebol a partir de dados de GPS. Classifica perfis de jogadores com K-Means e alerta quedas de rendimento com Isolation Forest.
+                </p>
+                <ul class="project-wrapper__tags"><li>React</li><li>Node.js</li><li>Prisma</li><li>PostgreSQL</li><li>Python/FastAPI</li><li>scikit-learn</li></ul>
+                <a href="https://github.com/TechWizards-Tech/wizard-vision" target="_blank" class="cta-btn cta-btn--hero">Repositório</a>
+              </div>
+            </div>
+
+            <!-- Projeto 6 – Chatbot PROCON (DSM-6) -->
+            <div class="col-lg-4 col-sm-12">
+              <div class="project-wrapper__text load-hidden">
+                <h3 class="project-wrapper__text-title">Chatbot PROCON Jacareí</h3>
+                <p class="mb-4">
+                  Chatbot no WhatsApp que orienta o consumidor seguindo os fluxos de atendimento do PROCON, com agendamento presencial e painel web para a equipe. Inclui LLM local e adequação à LGPD.
+                </p>
+                <ul class="project-wrapper__tags"><li>TypeScript</li><li>Node.js</li><li>React</li><li>PostgreSQL</li><li>Ollama</li><li>Docker</li></ul>
+                <a href="https://github.com/TechWizards-Tech/DSM-6" target="_blank" class="cta-btn cta-btn--hero">Repositório</a>
               </div>
             </div>
 
@@ -135,5 +165,6 @@
         </div>
       </div>
     </footer>
+    <script type="module" src="index.js"></script>
   </body>
 </html>

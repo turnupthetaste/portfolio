@@ -5,7 +5,7 @@
     $primary-color 0%,
     $secondary-color 100%
   );
-  color: $white-color;
+  color: $bg-color;
   height: 100%;
   border-top: 0px;
   -webkit-clip-path: polygon(0 0, 100% 0, 100% 80%, 0 100%);
@@ -47,12 +47,17 @@
         align-items: center;
       }
 
+      align-items: center;
+
       &-text {
-        text-align: left;
-        margin-top: 20px;
+        text-align: center;
+        margin: 2.4rem auto 3.2rem;
+        max-width: 62ch;
+        font-size: 1.8rem;
+        line-height: 1.7;
 
         @include respond(tab-port) {
-          text-align: left;
+          text-align: center;
         }
         @include respond(tab-port-sm) {
           text-align: center;
