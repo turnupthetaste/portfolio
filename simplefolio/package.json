@@ -6,12 +6,14 @@
   "source": "src/index.html",
   "scripts": {
   "start": "parcel",
-  "build": "parcel build --public-url /ra2581392413032/"
+  "build": "parcel build --public-url /ra2581392413032/",
+  "build:pages": "parcel build --public-url /portfolio/ --dist-dir ../docs --no-source-maps"
 },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/cobiwave/simplefolio"
   },
+  
   "keywords": [],
   "author": "Jacobo Martinez",
   "license": "ISC",
